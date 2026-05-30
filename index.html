@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>NeuroLearn</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+<h1>NeuroLearn</h1>
+<img src="icon1.png" width="120">
+<p class="tag">Adaptive Learning Interface</p>
+
+<textarea id="inputText"
+ placeholder="Paste your study text here"></textarea></textarea>
+
+<div class="buttons">
+<button onclick="simplifyText()">Simplify</button>
+<button onclick="voiceInput()">🎤 Voice Input</button>
+<button onclick="readText()">Read Aloud</button>
+<button onclick="focusMode()">Focus Mode</button>
+<button onclick="calmMode()">Calm Colors</button>
+<button onclick="setProfile('dyslexia')">Dyslexia Profile</button>
+  <button onclick="setProfile('adhd')">ADHD Profile</button>
+<button onclick="darkMode()">Dark Mode</button>
+<button onclick="suggestVideos()">Suggest Videos</button>
+</div>
+<br><br>
+<label>Reading Speed</label>
+<input type="range" id="speed" min="0.5" max="2" step="0.1" value="1">
+
+<h2>Adaptive Output</h2>
+<div id="output"></div>
+<h2>Suggested Videos</h2>
+<div id="videos"></div>
+
+<script src="script.js"></script>
